@@ -65,6 +65,7 @@ export function AudioProvider({ children }: { children: React.ReactNode }) {
         ref={audioRef}
         src={src}
         preload='auto'
+        loop
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
         onEnded={() => setIsPlaying(false)}
